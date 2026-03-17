@@ -1,16 +1,19 @@
 package tests;
 
 import api.RecipesApi;
+import io.qameta.allure.testng.AllureTestNg;
 import io.restassured.path.json.JsonPath;
 import io.restassured.response.Response;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import java.util.List;
 
 import static config.JsonLoader.loadJson;
 
+@Listeners({AllureTestNg.class})
 public class RecipesApiTests {
 
     private RecipesApi recipesApi;
