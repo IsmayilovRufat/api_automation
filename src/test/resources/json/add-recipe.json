@@ -1,0 +1,17 @@
+{
+  "name": "Tasty Pizza",
+  "ingredients": ["Dough", "Tomato", "Cheese"],
+  "instructions": ["Mix", "Bake"],
+  "prepTimeMinutes": 15,
+  "cookTimeMinutes": 20,
+  "servings": 2,
+  "difficulty": "Easy",
+  "cuisine": "Italian",
+  "caloriesPerServing": 250,
+  "tags": ["Pizza"],
+  "image": "https://example.com/pizza.jpg",
+  "rating": 4.5,
+  "reviewCount": 0,
+  "mealType": ["Dinner"]
+}
+
